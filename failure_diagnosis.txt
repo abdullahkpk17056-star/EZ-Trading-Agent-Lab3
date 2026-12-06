@@ -1,0 +1,12 @@
+EZ Trading Agen - Gap and Failure Diagnosis
+===========================================
+Best baseline by held-out test F1: GRU (F1=0.5922).
+Largest train-test accuracy gap: ANN (gap=0.0300).
+False positive: predicted UP while actual label was DOWN/FLAT.
+False negative: predicted DOWN/FLAT while actual label was UP.
+Interpret metrics jointly; class balance, ROC-AUC and confusion matrices matter.
+No trading profitability is claimed; fees, spread, slippage and portfolio risk are not modeled.
+ANN: FP=304, FN=150, accuracy gap=0.0300.
+CNN: FP=82, FN=358, accuracy gap=0.0141.
+LSTM: FP=221, FN=208, accuracy gap=-0.0138.
+GRU: FP=256, FN=160, accuracy gap=-0.0279.
