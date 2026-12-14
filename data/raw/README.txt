@@ -1,0 +1,1 @@
+The market_data.csv file is created by generate_demo_data.py for an offline smoke test, or download_data.py for genuine Yahoo Finance data. Keep the DataType marker and data source details with any submitted experiment.

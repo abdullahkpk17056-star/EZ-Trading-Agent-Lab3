@@ -1,0 +1,75 @@
+{
+  "project": "EZ Trading Agen \u2014 Lab Assignment 4",
+  "framework": "PyTorch 2.10.0+cpu",
+  "dataset_type": "synthetic_demo",
+  "input_shape": [
+    30,
+    9
+  ],
+  "features": [
+    "return_1d",
+    "return_5d",
+    "open_close_return",
+    "high_low_range",
+    "volume_change",
+    "sma_5_gap",
+    "sma_20_gap",
+    "volatility_10",
+    "rsi_14"
+  ],
+  "random_seed": 42,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "batch_size": 128,
+  "proposed_model": {
+    "architecture": "Multi-scale residual CNN + BiGRU + temporal attention + focal loss",
+    "weights": "saved_models/proposed/best_model.pt",
+    "sha256": "7c1617716463c52f3248603e07cbc442808522e97da7956256ca5eb69cdea1f3",
+    "parameters": 24850,
+    "best_validation_epoch": 3,
+    "best_validation_loss": 0.086123
+  },
+  "preprocessor": {
+    "path": "saved_models/preprocessors/feature_scaler.joblib",
+    "sha256": "a9da96967ca9f8e1db82f0d2ebebadcfd5d20fab65da7cdd228c287dee5b38a7"
+  },
+  "ablations": {
+    "A_full": {
+      "weights": "saved_models/ablations/a_full.pt",
+      "sha256": "7c1617716463c52f3248603e07cbc442808522e97da7956256ca5eb69cdea1f3",
+      "variant": "full",
+      "loss": "focal",
+      "best_epoch": 3
+    },
+    "B_without_attention": {
+      "weights": "saved_models/ablations/b_without_attention.pt",
+      "sha256": "82755287a28c3316ed321ef25075af8bec3e6837189ccbc8e8c63958e72290f9",
+      "variant": "no_attention",
+      "loss": "focal",
+      "best_epoch": 4
+    },
+    "C_without_multiscale": {
+      "weights": "saved_models/ablations/c_without_multiscale.pt",
+      "sha256": "4d7dff724bb1c6b1e6380834c3c157b317304f735e62ee4b211d3073cfbede94",
+      "variant": "no_multiscale",
+      "loss": "focal",
+      "best_epoch": 4
+    },
+    "D_without_focal_loss": {
+      "weights": "saved_models/ablations/d_without_focal_loss.pt",
+      "sha256": "31a42d9a93c63e1df109819397785eb744a87e07a82034a990c58eb5fad26e6a",
+      "variant": "full",
+      "loss": "bce",
+      "best_epoch": 4
+    }
+  },
+  "inference_module": "src/inference.py",
+  "inference_verification": {
+    "status": "PASS",
+    "input": "deployment/unseen_raw_sample.json",
+    "uses_training_free_weights_and_saved_scaler": true,
+    "prediction": "UP",
+    "confidence": 0.519625
+  },
+  "note": "The inference check uses one held-out test-window sample converted back to raw feature units. No training or dataset loading is performed by src/inference.py."
+}

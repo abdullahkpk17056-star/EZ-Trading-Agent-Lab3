@@ -1,0 +1,76 @@
+{
+  "project": "EZ Trading Agen",
+  "dataset_type": [
+    "synthetic_demo"
+  ],
+  "raw_file": "data/raw/market_data.csv",
+  "raw_sha256": "114f8244bf1abd64353142799ec693120f69f6be9d26f89df087041a2e601a65",
+  "target": "Next-session direction: 1=UP, 0=DOWN_OR_FLAT",
+  "features": [
+    "return_1d",
+    "return_5d",
+    "open_close_return",
+    "high_low_range",
+    "volume_change",
+    "sma_5_gap",
+    "sma_20_gap",
+    "volatility_10",
+    "rsi_14"
+  ],
+  "sequence_length": 30,
+  "scaler_fit_on": "train split only",
+  "scaler_sha256": "a9da96967ca9f8e1db82f0d2ebebadcfd5d20fab65da7cdd228c287dee5b38a7",
+  "test_indices_sha256": "415d131563f38286d06f41d2a58b079464be356b88362f3f01516634ba1004d4",
+  "label_date_checked": true,
+  "shuffle_before_split": false,
+  "ticker_overlap_check": {
+    "train_validation": [],
+    "train_test": [],
+    "validation_test": []
+  },
+  "splits": {
+    "train": {
+      "rows": 9308,
+      "samples": 9192,
+      "tickers": [
+        "AAPL",
+        "AMZN",
+        "GOOGL",
+        "MSFT"
+      ],
+      "date_min": "2015-01-28",
+      "date_max": "2023-12-28",
+      "positive_rate": 0.5039750752041254
+    },
+    "validation": {
+      "rows": 522,
+      "samples": 464,
+      "tickers": [
+        "META",
+        "NVDA"
+      ],
+      "date_min": "2024-01-01",
+      "date_max": "2024-12-30",
+      "positive_rate": 0.49808429118773945
+    },
+    "test": {
+      "rows": 1004,
+      "samples": 946,
+      "tickers": [
+        "JPM",
+        "TSLA"
+      ],
+      "date_min": "2025-01-01",
+      "date_max": "2026-12-03",
+      "positive_rate": 0.4940239043824701
+    }
+  },
+  "integrity_checks": {
+    "required_columns_present": true,
+    "raw_numeric_missing_values": 0,
+    "ticker_domains_disjoint": true,
+    "train_label_cutoff_valid": true,
+    "validation_label_cutoff_valid": true,
+    "scaler_train_only": true
+  }
+}

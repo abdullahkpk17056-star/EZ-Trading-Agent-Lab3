@@ -6,3 +6,6 @@ joblib>=1.3
 torch>=2.2
 # Optional for real data download (pip install yfinance)
 yfinance>=0.2.40
+
+# Explainability (SHAP GradientExplainer)
+shap>=0.46

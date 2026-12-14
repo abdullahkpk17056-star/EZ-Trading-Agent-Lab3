@@ -1,0 +1,1 @@
+Lab Assignment 4 package was prepared from the full requirements text pasted in the conversation. The pasted text ends mid-sentence after: 'Any script that re-runs training during inference will lose'. If the instructor's PDF has additional pages or a continuation of the rubric, those unseen requirements are not represented here.

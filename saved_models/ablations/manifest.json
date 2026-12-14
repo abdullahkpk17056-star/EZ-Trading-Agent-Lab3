@@ -1,0 +1,30 @@
+{
+  "A_full": {
+    "weights": "saved_models/ablations/a_full.pt",
+    "sha256": "7c1617716463c52f3248603e07cbc442808522e97da7956256ca5eb69cdea1f3",
+    "variant": "full",
+    "loss": "focal",
+    "best_epoch": 3
+  },
+  "B_without_attention": {
+    "weights": "saved_models/ablations/b_without_attention.pt",
+    "sha256": "82755287a28c3316ed321ef25075af8bec3e6837189ccbc8e8c63958e72290f9",
+    "variant": "no_attention",
+    "loss": "focal",
+    "best_epoch": 4
+  },
+  "C_without_multiscale": {
+    "weights": "saved_models/ablations/c_without_multiscale.pt",
+    "sha256": "4d7dff724bb1c6b1e6380834c3c157b317304f735e62ee4b211d3073cfbede94",
+    "variant": "no_multiscale",
+    "loss": "focal",
+    "best_epoch": 4
+  },
+  "D_without_focal_loss": {
+    "weights": "saved_models/ablations/d_without_focal_loss.pt",
+    "sha256": "31a42d9a93c63e1df109819397785eb744a87e07a82034a990c58eb5fad26e6a",
+    "variant": "full",
+    "loss": "bce",
+    "best_epoch": 4
+  }
+}

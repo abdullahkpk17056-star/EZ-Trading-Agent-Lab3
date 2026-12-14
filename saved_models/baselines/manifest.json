@@ -1,0 +1,184 @@
+{
+  "project": "EZ Trading Agen",
+  "framework": "PyTorch 2.10.0+cpu",
+  "input_shape": [
+    30,
+    9
+  ],
+  "decision_threshold": 0.5,
+  "training_device": "cpu",
+  "random_seed": 42,
+  "class_counts_train": {
+    "0": 4552,
+    "1": 4640
+  },
+  "models": {
+    "ANN": {
+      "weights": "saved_models/baselines/ann.pt",
+      "sha256": "ef3d366a203e0337b03af93beed26f47cb00426d017bd455192de8232488647c",
+      "status": "trained_and_saved",
+      "best_epoch": 1,
+      "epochs_completed": 5,
+      "first_train_loss": 0.6877752095460892,
+      "last_train_loss": 0.6638931814167235,
+      "best_validation_loss": 0.6885730028152466,
+      "finite_loss_all_epochs": true,
+      "validation_metrics": {
+        "accuracy": 0.5021551724137931,
+        "balanced_accuracy": 0.5045002324500232,
+        "precision": 0.48880597014925375,
+        "recall": 0.5822222222222222,
+        "f1": 0.5314401622718052,
+        "log_loss": 0.6947493287385802,
+        "roc_auc": 0.5117991631799164,
+        "pr_auc": 0.499225879119922
+      },
+      "test_metrics": {
+        "accuracy": 0.5200845665961945,
+        "balanced_accuracy": 0.5236127508854782,
+        "precision": 0.5064935064935064,
+        "recall": 0.6753246753246753,
+        "f1": 0.5788497217068646,
+        "log_loss": 0.6907232127071689,
+        "roc_auc": 0.5436209795713929,
+        "pr_auc": 0.5400116373941997,
+        "latency_ms_per_sample": 0.03166031999626284
+      },
+      "sha256_verified_before_benchmark": true
+    },
+    "CNN": {
+      "weights": "saved_models/baselines/cnn.pt",
+      "sha256": "a1c9aae2d79db0a651bdf8d5382605910bc0034e89ecbfe23e194ecd5c3160bd",
+      "status": "trained_and_saved",
+      "best_epoch": 6,
+      "epochs_completed": 10,
+      "first_train_loss": 0.6876591278447045,
+      "last_train_loss": 0.6712038003736072,
+      "best_validation_loss": 0.681424617767334,
+      "finite_loss_all_epochs": true,
+      "validation_metrics": {
+        "accuracy": 0.5344827586206896,
+        "balanced_accuracy": 0.5248163644816365,
+        "precision": 0.5542168674698795,
+        "recall": 0.20444444444444446,
+        "f1": 0.2987012987012987,
+        "log_loss": 0.6882361474672034,
+        "roc_auc": 0.5510181311018132,
+        "pr_auc": 0.5435929045668786
+      },
+      "test_metrics": {
+        "accuracy": 0.5348837209302325,
+        "balanced_accuracy": 0.5278433687524596,
+        "precision": 0.5591397849462365,
+        "recall": 0.22510822510822512,
+        "f1": 0.32098765432098764,
+        "log_loss": 0.6902903427725282,
+        "roc_auc": 0.5418992164859934,
+        "pr_auc": 0.538380661762645,
+        "latency_ms_per_sample": 0.09998577000260411
+      },
+      "sha256_verified_before_benchmark": true
+    },
+    "LSTM": {
+      "weights": "saved_models/baselines/lstm.pt",
+      "sha256": "2fd7fb51593be1130643a2579892b720a89e108cf7b1a021011b4f4b80eb4683",
+      "status": "trained_and_saved",
+      "best_epoch": 3,
+      "epochs_completed": 7,
+      "first_train_loss": 0.6854715181721581,
+      "last_train_loss": 0.6824727430939674,
+      "best_validation_loss": 0.6829516291618347,
+      "finite_loss_all_epochs": true,
+      "validation_metrics": {
+        "accuracy": 0.540948275862069,
+        "balanced_accuracy": 0.539814039981404,
+        "precision": 0.5280373831775701,
+        "recall": 0.5022222222222222,
+        "f1": 0.5148063781321185,
+        "log_loss": 0.6894557598917572,
+        "roc_auc": 0.5512226871222687,
+        "pr_auc": 0.5258636929457721
+      },
+      "test_metrics": {
+        "accuracy": 0.5465116279069767,
+        "balanced_accuracy": 0.546585989767808,
+        "precision": 0.5347368421052632,
+        "recall": 0.5497835497835498,
+        "f1": 0.5421558164354322,
+        "log_loss": 0.6846932242303098,
+        "roc_auc": 0.585757217988623,
+        "pr_auc": 0.5768857234528229,
+        "latency_ms_per_sample": 0.19443610000053013
+      },
+      "sha256_verified_before_benchmark": true
+    },
+    "GRU": {
+      "weights": "saved_models/baselines/gru.pt",
+      "sha256": "da82f33015a431acec40cd071d68d4432ae9dc9d4f10558218f9af89c4d1c946",
+      "status": "trained_and_saved",
+      "best_epoch": 4,
+      "epochs_completed": 8,
+      "first_train_loss": 0.6848369671238793,
+      "last_train_loss": 0.6820154868894153,
+      "best_validation_loss": 0.6838914155960083,
+      "finite_loss_all_epochs": true,
+      "validation_metrics": {
+        "accuracy": 0.5301724137931034,
+        "balanced_accuracy": 0.5310460251046025,
+        "precision": 0.5142857142857142,
+        "recall": 0.56,
+        "f1": 0.5361702127659574,
+        "log_loss": 0.6903268172187043,
+        "roc_auc": 0.5421664342166435,
+        "pr_auc": 0.5213770838927452
+      },
+      "test_metrics": {
+        "accuracy": 0.5602536997885835,
+        "balanced_accuracy": 0.5623770169224714,
+        "precision": 0.5412186379928315,
+        "recall": 0.6536796536796536,
+        "f1": 0.592156862745098,
+        "log_loss": 0.6840222405183861,
+        "roc_auc": 0.5872978605416622,
+        "pr_auc": 0.5762110506428423,
+        "latency_ms_per_sample": 0.3528169599985631
+      },
+      "sha256_verified_before_benchmark": true
+    }
+  },
+  "trained_at_utc": "2026-12-06T10:20:15.268616+00:00",
+  "reload_verification": {
+    "checked_at_utc": "2026-12-06T10:20:58.377922+00:00",
+    "models": {
+      "ANN": {
+        "status": "PASS",
+        "sha256_match": true,
+        "prediction_shape_valid": true,
+        "predictions_finite": true,
+        "sample_count": 5
+      },
+      "CNN": {
+        "status": "PASS",
+        "sha256_match": true,
+        "prediction_shape_valid": true,
+        "predictions_finite": true,
+        "sample_count": 5
+      },
+      "LSTM": {
+        "status": "PASS",
+        "sha256_match": true,
+        "prediction_shape_valid": true,
+        "predictions_finite": true,
+        "sample_count": 5
+      },
+      "GRU": {
+        "status": "PASS",
+        "sha256_match": true,
+        "prediction_shape_valid": true,
+        "predictions_finite": true,
+        "sample_count": 5
+      }
+    },
+    "overall_status": "PASS"
+  }
+}
